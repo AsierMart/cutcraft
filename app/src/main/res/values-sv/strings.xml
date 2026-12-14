@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Offline AI Bakgrundsborttagare &amp; Vektorstudio</string>
+
+    <string name="home_badge_offline">100% Offline AI • Inga molnuppladdningar</string>
+    <string name="home_headline">Klipp ut valfritt objekt.\nExportera redo att redigera.</string>
+    <string name="home_subheadline">Tryck för att behålla eller ta bort detaljer med lokal MobileSAM-AI. Exportera transparent PNG, WebP eller redigerbar SVG-vektor.</string>
+    <string name="action_pick_gallery">Välj från galleri</string>
+    <string name="action_take_photo">Ta ett foto</string>
+    <string name="action_try_demo">Testa med exempelbild</string>
+    <string name="action_help">Så funkar det</string>
+    <string name="home_pill_png">Transparent PNG</string>
+    <string name="home_pill_svg">Redigerbar SVG</string>
+    <string name="home_pill_private">100% Privat</string>
+
+    <string name="onboarding_title">Så fungerar CutCraft</string>
+    <string name="onboarding_subtitle">Ta bort bakgrunder 100% offline i 3 steg — helt utan moln.</string>
+    <string name="onboarding_before">Original</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Välj eller dela ett foto</string>
+    <string name="onboarding_step1_desc">Öppna från galleriet, ta en bild eller dela direkt från en annan app.</string>
+    <string name="onboarding_step2_title">2. Finjustera med AI (+ / -)</string>
+    <string name="onboarding_step2_desc">AI väljer huvudmotivet automatiskt. Tryck + för att behålla eller - för att radera.</string>
+    <string name="onboarding_step3_title">3. Exportera redo att redigera</string>
+    <string name="onboarding_step3_desc">Spara transparent PNG, WebP eller redigerbar SVG med Auto-Trim.</string>
+    <string name="onboarding_cta_demo">Testa exempelbild</string>
+    <string name="onboarding_cta_start">Börja med mitt foto</string>
+
+    <string name="action_new_photo">Ny</string>
+    <string name="action_undo">Ångra</string>
+    <string name="action_compare">Original</string>
+    <string name="action_export">Exportera</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">GRATIS</string>
+
+    <string name="status_encoding">Analyserar foto offline med AI…</string>
+    <string name="status_refining">Uppdaterar markering…</string>
+    <string name="status_exporting">Skapar redigerbar fil…</string>
+    <string name="status_hint_tap">Tryck på objekt (+) för att behålla eller bakgrund (-) för att radera</string>
+    <string name="status_export_saved">Sparad i %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Kunde inte läsa in bilden.</string>
+    <string name="error_ai_failed">AI-fel: %1$s</string>
+    <string name="error_export_failed">Export misslyckades: %1$s</string>
+
+    <string name="tab_select">AI &amp; Pensel</string>
+    <string name="tab_edges">Kanter</string>
+    <string name="tab_style">Stil</string>
+
+    <string name="tool_ai_keep">AI Behåll +</string>
+    <string name="tool_ai_remove">AI Radera -</string>
+    <string name="tool_brush_restore">Pensel +</string>
+    <string name="tool_brush_erase">Sudd -</string>
+    <string name="action_auto_subject">Auto Motiv</string>
+    <string name="action_invert">Invertera</string>
+    <string name="action_clear_edits">Återställ</string>
+    <string name="label_brush_size">Penselstorlek</string>
+
+    <string name="label_edge_shift">Justera kant (krymp / utöka)</string>
+    <string name="label_edge_feather">Kantutjämning</string>
+    <string name="label_auto_trim">Beskär marginaler automatiskt (Trim)</string>
+    <string name="label_auto_trim_desc">Beskär tätt runt objektet för Canva och Figma</string>
+
+    <string name="label_background">Bakgrund</string>
+    <string name="bg_transparent">Transparent</string>
+    <string name="bg_white">Vit</string>
+    <string name="bg_dark">Mörk</string>
+    <string name="bg_blue">Himmel</string>
+    <string name="bg_gradient">Gradient</string>
+    <string name="label_sticker_outline">Klistermärkeskant</string>
+    <string name="outline_none">Ingen</string>
+    <string name="outline_thin">Tunn</string>
+    <string name="outline_medium">Medium</string>
+    <string name="outline_thick">Tjock</string>
+    <string name="label_drop_shadow">Studioskugga</string>
+
+    <string name="export_title">Exportera redigerbar bild</string>
+    <string name="export_subtitle">Välj format för Photoshop, Figma, Canva, Illustrator eller Stickers</string>
+    <string name="fmt_png_std_title">PNG Transparent (Standard)</string>
+    <string name="fmt_png_std_desc">Skarp transparens upp till 1080px — Gratis</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Original)</string>
+    <string name="fmt_png_hd_desc">Full originalupplösning utan förlust</string>
+    <string name="fmt_webp_title">WebP Transparent Förlustfri</string>
+    <string name="fmt_webp_desc">Liten filstorlek för webb, appar och stickers</string>
+    <string name="fmt_svg_mask_title">SVG Redigerbar Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Redigerbar vektorkontur + urklipp för Figma &amp; Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Vektor Färglager</string>
+    <string name="fmt_svg_layers_desc">100% skalbara vektorbanor grupperade efter färg</string>
+    <string name="fmt_svg_silhouette_title">SVG Ren Silhuett</string>
+    <string name="fmt_svg_silhouette_desc">En ren vektorbana för Cricut, skärplotter &amp; logotyper</string>
+    <string name="label_svg_colors">Vektorfärglager: %1$d</string>
+    <string name="action_save_device">Spara</string>
+    <string name="action_save_share">Spara &amp; Dela</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Lås upp Ultra HD, Redigerbar SVG &amp; Studioeffekter</string>
+    <string name="pro_permanent_active">Livstids Pro aktivt — Obegränsade exporter utan reklam!</string>
+    <string name="pro_pass_active">Gratis 24h Pro-pass aktivt (%1$dh kvar)</string>
+    <string name="pro_benefit_no_ads">Reklamfritt — tar bort banners &amp; helskärmsannonser</string>
+    <string name="pro_benefit_hd">Full Ultra HD PNG- &amp; förlustfri WebP-export</string>
+    <string name="pro_benefit_svg">Redigerbar SVG: clip-path, färglager &amp; silhuett</string>
+    <string name="pro_benefit_style">Stickerkanter, studioskugga &amp; gradientbakgrunder</string>
+    <string name="pro_benefit_offline">100% lokal AI — engångsbetalning utan prenumeration</string>
+    <string name="pro_cta_watch_ad">Se 1 kort video • Gratis 24h Pro-pass</string>
+    <string name="pro_cta_loading_ad">Laddar video…</string>
+    <string name="pro_cta_buy_forever">Lås upp Pro för alltid — %1$s</string>
+    <string name="pro_restore">Återställ köp</string>
+    <string name="pro_continue_free">Fortsätt gratis</string>
+    <string name="pro_pass_granted">24h Pro-pass aktiverat! HD, SVG &amp; reklamfritt är klart.</string>
+    <string name="pro_ad_unavailable">Annons inte tillgänglig (%1$s). Kontrollera anslutning eller välj Pro.</string>
+    <string name="pro_reason_format">%1$s är en Pro-funktion. Lås upp 24h gratis eller för alltid!</string>
+    <string name="pro_reason_style">Pro-stilar (stickerkant, skugga eller bakgrund) är aktiverade.</string>
+    <string name="pro_debug_title">Simulera Pro (Debug)</string>
+    <string name="pro_debug_desc">Testa Pro-funktioner lokalt i Debug-versioner</string>
+</resources>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">离线AI抠图与矢量编辑工作室</string>
+
+    <string name="home_badge_offline">100% 离线AI • 无需上传云端</string>
+    <string name="home_headline">精准抠出任意物体。\n导出即可轻松编辑。</string>
+    <string name="home_subheadline">本地运行 MobileSAM AI，轻点即可保留或擦除细节。支持导出透明 PNG、WebP 以及可编辑的 SVG 矢量文件。</string>
+    <string name="action_pick_gallery">从相册选择</string>
+    <string name="action_take_photo">拍摄照片</string>
+    <string name="action_try_demo">使用示例图片体验</string>
+    <string name="action_help">使用说明</string>
+    <string name="home_pill_png">透明 PNG</string>
+    <string name="home_pill_svg">可编辑 SVG</string>
+    <string name="home_pill_private">100% 隐私</string>
+
+    <string name="onboarding_title">CutCraft 使用指南</string>
+    <string name="onboarding_subtitle">3步完成 100% 离线去背景 — 照片绝不上传云端。</string>
+    <string name="onboarding_before">原图</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. 选择或分享照片</string>
+    <string name="onboarding_step1_desc">从相册打开、现场拍照，或从其他应用直接分享导入。</string>
+    <string name="onboarding_step2_title">2. 用 AI 轻点微调 (+ / -)</string>
+    <string name="onboarding_step2_desc">AI 自动识别主体。点 + 保留细节，点 - 擦除多余背景。</string>
+    <string name="onboarding_step3_title">3. 导出可编辑文件</string>
+    <string name="onboarding_step3_desc">保存自动裁剪边缘的透明 PNG、WebP 或可编辑 SVG 矢量图。</string>
+    <string name="onboarding_cta_demo">体验示例图片</string>
+    <string name="onboarding_cta_start">使用我的照片开始</string>
+
+    <string name="action_new_photo">换图</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_compare">原图</string>
+    <string name="action_export">导出</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">免费</string>
+
+    <string name="status_encoding">正在离线使用 AI 分析图片…</string>
+    <string name="status_refining">正在更新选区…</string>
+    <string name="status_exporting">正在生成可编辑文件…</string>
+    <string name="status_hint_tap">点击物体保留 (+)，点击背景擦除 (-)</string>
+    <string name="status_export_saved">已保存至 %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">无法加载该图片。</string>
+    <string name="error_ai_failed">AI 错误：%1$s</string>
+    <string name="error_export_failed">导出失败：%1$s</string>
+
+    <string name="tab_select">AI 与画笔</string>
+    <string name="tab_edges">边缘</string>
+    <string name="tab_style">样式</string>
+
+    <string name="tool_ai_keep">AI 保留 +</string>
+    <string name="tool_ai_remove">AI 擦除 -</string>
+    <string name="tool_brush_restore">画笔 +</string>
+    <string name="tool_brush_erase">橡皮 -</string>
+    <string name="action_auto_subject">自动选主体</string>
+    <string name="action_invert">反选</string>
+    <string name="action_clear_edits">重置</string>
+    <string name="label_brush_size">画笔大小</string>
+
+    <string name="label_edge_shift">边缘收缩 / 扩展</string>
+    <string name="label_edge_feather">边缘羽化柔和度</string>
+    <string name="label_auto_trim">自动裁剪透明边距 (Trim)</string>
+    <string name="label_auto_trim_desc">紧贴物体裁剪，方便直接拖入 Canva 或 Figma</string>
+
+    <string name="label_background">背景</string>
+    <string name="bg_transparent">透明</string>
+    <string name="bg_white">纯白</string>
+    <string name="bg_dark">深色</string>
+    <string name="bg_blue">天蓝</string>
+    <string name="bg_gradient">渐变</string>
+    <string name="label_sticker_outline">贴纸描边</string>
+    <string name="outline_none">无</string>
+    <string name="outline_thin">细</string>
+    <string name="outline_medium">中</string>
+    <string name="outline_thick">粗</string>
+    <string name="label_drop_shadow">工作室阴影</string>
+
+    <string name="export_title">导出可编辑图像</string>
+    <string name="export_subtitle">选择适用于 Photoshop、Figma、Canva、Illustrator 或贴纸的格式</string>
+    <string name="fmt_png_std_title">透明 PNG（标准）</string>
+    <string name="fmt_png_std_desc">最高 1080px 清晰透明通道 — 免费</string>
+    <string name="fmt_png_hd_title">PNG 超清（原图分辨率）</string>
+    <string name="fmt_png_hd_desc">完整原始分辨率，无损透明</string>
+    <string name="fmt_webp_title">无损透明 WebP</string>
+    <string name="fmt_webp_desc">体积更小，适合网页、应用和表情贴纸</string>
+    <string name="fmt_svg_mask_title">SVG 可编辑剪裁路径</string>
+    <string name="fmt_svg_mask_desc">可编辑矢量轮廓 + 抠图，适配 Figma 与 Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG 矢量分色图层</string>
+    <string name="fmt_svg_layers_desc">按颜色分组的 100% 无损缩放矢量路径</string>
+    <string name="fmt_svg_silhouette_title">SVG 纯色剪影</string>
+    <string name="fmt_svg_silhouette_desc">单一干净矢量路径，适合刻字机与标志设计</string>
+    <string name="label_svg_colors">矢量分色图层数：%1$d</string>
+    <string name="action_save_device">保存到设备</string>
+    <string name="action_save_share">保存并分享</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">解锁超清导出、可编辑 SVG 矢量与工作室特效</string>
+    <string name="pro_permanent_active">永久 Pro 已激活 — 畅享无广告无限导出！</string>
+    <string name="pro_pass_active">24小时免费 Pro 通行证已激活（剩余 %1$d 小时）</string>
+    <string name="pro_benefit_no_ads">无广告体验 — 移除底部横幅与插页广告</string>
+    <string name="pro_benefit_hd">原图分辨率 PNG 超清与无损 WebP 导出</string>
+    <string name="pro_benefit_svg">可编辑 SVG：剪裁路径、分色矢量图层与剪影</string>
+    <string name="pro_benefit_style">贴纸描边、工作室阴影与渐变背景</string>
+    <string name="pro_benefit_offline">100% 本地 AI — 一次买断，无月费订阅</string>
+    <string name="pro_cta_watch_ad">观看 1 个短视频 • 免费解锁 24 小时 Pro</string>
+    <string name="pro_cta_loading_ad">正在加载视频…</string>
+    <string name="pro_cta_buy_forever">永久解锁 Pro — %1$s</string>
+    <string name="pro_restore">恢复购买</string>
+    <string name="pro_continue_free">继续免费使用</string>
+    <string name="pro_pass_granted">24小时 Pro 已解锁！超清、SVG 及无广告已就绪。</string>
+    <string name="pro_ad_unavailable">广告暂不可用 (%1$s)。请检查网络或解锁 Pro。</string>
+    <string name="pro_reason_format">%1$s 为 Pro 功能。免费解锁 24 小时或永久升级！</string>
+    <string name="pro_reason_style">已启用 Pro 样式（贴纸描边、阴影或自定义背景）。</string>
+    <string name="pro_debug_title">模拟 Pro（Debug）</string>
+    <string name="pro_debug_desc">在 Debug 版本中本地测试 Pro 功能</string>
+</resources>

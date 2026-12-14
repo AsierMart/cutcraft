@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Офлайн ИИ-удаление фона и векторная студия</string>
+
+    <string name="home_badge_offline">100% Офлайн ИИ • Без загрузки в облако</string>
+    <string name="home_headline">Вырежьте любой объект.\nЭкспорт готов к правке.</string>
+    <string name="home_subheadline">Нажмите, чтобы сохранить или удалить детали с помощью локального ИИ MobileSAM. Экспорт в прозрачный PNG, WebP или редактируемый SVG.</string>
+    <string name="action_pick_gallery">Выбрать из галереи</string>
+    <string name="action_take_photo">Сделать фото</string>
+    <string name="action_try_demo">Попробовать на примере</string>
+    <string name="action_help">Как это работает</string>
+    <string name="home_pill_png">Прозрачный PNG</string>
+    <string name="home_pill_svg">Редактируемый SVG</string>
+    <string name="home_pill_private">100% Приватно</string>
+
+    <string name="onboarding_title">Как работает CutCraft</string>
+    <string name="onboarding_subtitle">Удаляйте фон 100% офлайн за 3 шага — без отправки фото в облако.</string>
+    <string name="onboarding_before">Оригинал</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Выберите или отправьте фото</string>
+    <string name="onboarding_step1_desc">Откройте из галереи, сфотографируйте или поделитесь из другого приложения.</string>
+    <string name="onboarding_step2_title">2. Уточните с ИИ (+ / -)</string>
+    <string name="onboarding_step2_desc">ИИ сам выделит главный объект. Нажмите + чтобы добавить или - чтобы стереть.</string>
+    <string name="onboarding_step3_title">3. Экспортируйте для редактора</string>
+    <string name="onboarding_step3_desc">Сохраните PNG, WebP или векторный SVG с автообрезкой краёв.</string>
+    <string name="onboarding_cta_demo">Попробовать пример</string>
+    <string name="onboarding_cta_start">Начать со своим фото</string>
+
+    <string name="action_new_photo">Новое</string>
+    <string name="action_undo">Отмена</string>
+    <string name="action_compare">Оригинал</string>
+    <string name="action_export">Экспорт</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">БЕСПЛАТНО</string>
+
+    <string name="status_encoding">Анализ фото офлайн с помощью ИИ…</string>
+    <string name="status_refining">Обновление выделения…</string>
+    <string name="status_exporting">Создание файла…</string>
+    <string name="status_hint_tap">Нажмите на объект (+), чтобы сохранить, или на фон (-), чтобы стереть</string>
+    <string name="status_export_saved">Сохранено в %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Не удалось загрузить изображение.</string>
+    <string name="error_ai_failed">Ошибка ИИ: %1$s</string>
+    <string name="error_export_failed">Ошибка экспорта: %1$s</string>
+
+    <string name="tab_select">ИИ и Кисть</string>
+    <string name="tab_edges">Края</string>
+    <string name="tab_style">Стиль</string>
+
+    <string name="tool_ai_keep">ИИ Добавить +</string>
+    <string name="tool_ai_remove">ИИ Стереть -</string>
+    <string name="tool_brush_restore">Кисть +</string>
+    <string name="tool_brush_erase">Ластик -</string>
+    <string name="action_auto_subject">Авто-объект</string>
+    <string name="action_invert">Инверсия</string>
+    <string name="action_clear_edits">Сброс</string>
+    <string name="label_brush_size">Размер кисти</string>
+
+    <string name="label_edge_shift">Сдвиг края (сузить / расширить)</string>
+    <string name="label_edge_feather">Смягчение краёв</string>
+    <string name="label_auto_trim">Автообрезка прозрачных полей</string>
+    <string name="label_auto_trim_desc">Обрезает точно по контуру для Canva или Figma</string>
+
+    <string name="label_background">Фон</string>
+    <string name="bg_transparent">Прозрачный</string>
+    <string name="bg_white">Белый</string>
+    <string name="bg_dark">Тёмный</string>
+    <string name="bg_blue">Небо</string>
+    <string name="bg_gradient">Градиент</string>
+    <string name="label_sticker_outline">Контур стикера</string>
+    <string name="outline_none">Нет</string>
+    <string name="outline_thin">Тонкий</string>
+    <string name="outline_medium">Средний</string>
+    <string name="outline_thick">Толстый</string>
+    <string name="label_drop_shadow">Студийная тень</string>
+
+    <string name="export_title">Экспорт для редактирования</string>
+    <string name="export_subtitle">Выберите формат для Photoshop, Figma, Canva, Illustrator или стикеров</string>
+    <string name="fmt_png_std_title">Прозрачный PNG (Стандарт)</string>
+    <string name="fmt_png_std_desc">Чёткий альфа-канал до 1080px — Бесплатно</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Оригинал)</string>
+    <string name="fmt_png_hd_desc">Полное исходное разрешение без потерь</string>
+    <string name="fmt_webp_title">WebP без потерь</string>
+    <string name="fmt_webp_desc">Минимальный размер для веба, приложений и стикеров</string>
+    <string name="fmt_svg_mask_title">SVG Редактируемый Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Векторный контур + вырезка для Figma и Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Вектор по слоям</string>
+    <string name="fmt_svg_layers_desc">100% масштабируемый вектор с разделением по цветам</string>
+    <string name="fmt_svg_silhouette_title">SVG Чистый силуэт</string>
+    <string name="fmt_svg_silhouette_desc">Один чистый контур для плоттера Cricut и логотипов</string>
+    <string name="label_svg_colors">Векторные цветовые слои: %1$d</string>
+    <string name="action_save_device">Сохранить</string>
+    <string name="action_save_share">Сохранить и поделиться</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Откройте Ultra HD, векторный SVG и студийные эффекты</string>
+    <string name="pro_permanent_active">Постоянный Pro активен — Безлимитный экспорт без рекламы!</string>
+    <string name="pro_pass_active">Бесплатный 24ч Pro активен (осталось %1$dч)</string>
+    <string name="pro_benefit_no_ads">Без рекламы — убирает баннеры и межстраничные объявления</string>
+    <string name="pro_benefit_hd">Экспорт PNG Ultra HD (оригинал) и WebP без потерь</string>
+    <string name="pro_benefit_svg">Редактируемый SVG: clip-path, слои цветов и силуэт</string>
+    <string name="pro_benefit_style">Контур стикера, тень и градиентные фоны</string>
+    <string name="pro_benefit_offline">100% локальный ИИ — разовая покупка без подписок</string>
+    <string name="pro_cta_watch_ad">Посмотреть 1 видео • Бесплатный Pro на 24ч</string>
+    <string name="pro_cta_loading_ad">Загрузка видео…</string>
+    <string name="pro_cta_buy_forever">Открыть Pro навсегда — %1$s</string>
+    <string name="pro_restore">Восстановить покупку</string>
+    <string name="pro_continue_free">Продолжить бесплатно</string>
+    <string name="pro_pass_granted">Pro на 24ч активирован! HD, SVG и отсутствие рекламы доступны.</string>
+    <string name="pro_ad_unavailable">Реклама недоступна (%1$s). Проверьте сеть или откройте Pro.</string>
+    <string name="pro_reason_format">%1$s — функция Pro. Откройте на 24ч бесплатно или навсегда!</string>
+    <string name="pro_reason_style">Активны стили Pro (контур стикера, тень или фон).</string>
+    <string name="pro_debug_title">Режим Pro (Debug)</string>
+    <string name="pro_debug_desc">Локальная проверка функций Pro в Debug-сборке</string>
+</resources>

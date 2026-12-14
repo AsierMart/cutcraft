@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">オフラインAI背景透過 &amp; ベクタースタジオ</string>
+
+    <string name="home_badge_offline">100%オフラインAI • クラウド送信なし</string>
+    <string name="home_headline">あらゆる被写体を切り抜き。\n編集しやすい形式で書き出し。</string>
+    <string name="home_subheadline">端末内MobileSAM AIでタップするだけで正確に選択・消去。透過PNG、WebP、編集可能なSVGベクターを書き出せます。</string>
+    <string name="action_pick_gallery">ギャラリーから選ぶ</string>
+    <string name="action_take_photo">写真を撮る</string>
+    <string name="action_try_demo">サンプル画像で試す</string>
+    <string name="action_help">使い方</string>
+    <string name="home_pill_png">透過PNG</string>
+    <string name="home_pill_svg">編集可能SVG</string>
+    <string name="home_pill_private">100%安全</string>
+
+    <string name="onboarding_title">CutCraftの使い方</string>
+    <string name="onboarding_subtitle">クラウド送信なし、3ステップで100%オフライン背景切り抜き。</string>
+    <string name="onboarding_before">元画像</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. 写真を選ぶ・共有する</string>
+    <string name="onboarding_step1_desc">ギャラリー、カメラ、または他アプリの共有から直接開けます。</string>
+    <string name="onboarding_step2_title">2. AIタップで微調整 (+ / -)</string>
+    <string name="onboarding_step2_desc">AIが被写体を自動検出。残す部分は+、消す部分は-をタップ。</string>
+    <string name="onboarding_step3_title">3. 編集しやすい形式で書き出し</string>
+    <string name="onboarding_step3_desc">自動トリミング付きの透過PNG、WebP、編集可能なSVGで保存。</string>
+    <string name="onboarding_cta_demo">サンプル画像で試す</string>
+    <string name="onboarding_cta_start">自分の写真で始める</string>
+
+    <string name="action_new_photo">新規</string>
+    <string name="action_undo">元に戻す</string>
+    <string name="action_compare">元画像</string>
+    <string name="action_export">書き出し</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">無料</string>
+
+    <string name="status_encoding">オフラインAIで画像を解析中…</string>
+    <string name="status_refining">選択範囲を更新中…</string>
+    <string name="status_exporting">編集用ファイルを生成中…</string>
+    <string name="status_hint_tap">残す対象を(+)タップ、消す背景を(-)タップ</string>
+    <string name="status_export_saved">%1$s に保存しました (%2$dx%3$d)</string>
+    <string name="error_load_image">画像を読み込めませんでした。</string>
+    <string name="error_ai_failed">AIエラー: %1$s</string>
+    <string name="error_export_failed">書き出し失敗: %1$s</string>
+
+    <string name="tab_select">AI・ブラシ</string>
+    <string name="tab_edges">境界</string>
+    <string name="tab_style">スタイル</string>
+
+    <string name="tool_ai_keep">AI残す +</string>
+    <string name="tool_ai_remove">AI消す -</string>
+    <string name="tool_brush_restore">ブラシ +</string>
+    <string name="tool_brush_erase">消しゴム -</string>
+    <string name="action_auto_subject">自動検出</string>
+    <string name="action_invert">反転</string>
+    <string name="action_clear_edits">リセット</string>
+    <string name="label_brush_size">ブラシサイズ</string>
+
+    <string name="label_edge_shift">境界の縮小 / 拡大</string>
+    <string name="label_edge_feather">境界のぼかし</string>
+    <string name="label_auto_trim">余白を自動トリミング</string>
+    <string name="label_auto_trim_desc">CanvaやFigmaですぐ使えるよう被写体にぴったり切り抜きます</string>
+
+    <string name="label_background">背景</string>
+    <string name="bg_transparent">透過</string>
+    <string name="bg_white">白</string>
+    <string name="bg_dark">ダーク</string>
+    <string name="bg_blue">スカイ</string>
+    <string name="bg_gradient">グラデーション</string>
+    <string name="label_sticker_outline">ステッカー枠線</string>
+    <string name="outline_none">なし</string>
+    <string name="outline_thin">細い</string>
+    <string name="outline_medium">標準</string>
+    <string name="outline_thick">太い</string>
+    <string name="label_drop_shadow">スタジオシャドウ</string>
+
+    <string name="export_title">編集用画像を書き出す</string>
+    <string name="export_subtitle">Photoshop・Figma・Canva・Illustrator・スタンプ用の形式を選択</string>
+    <string name="fmt_png_std_title">透過PNG（標準）</string>
+    <string name="fmt_png_std_desc">最大1080pxの綺麗な透過PNG — 無料</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD（オリジナル）</string>
+    <string name="fmt_png_hd_desc">元の高解像度のまま無劣化で書き出し</string>
+    <string name="fmt_webp_title">透過WebP（無劣化）</string>
+    <string name="fmt_webp_desc">Web・アプリ・スタンプ向けの軽量ファイル</string>
+    <string name="fmt_svg_mask_title">SVG 編集可能クリップパス</string>
+    <string name="fmt_svg_mask_desc">FigmaやIllustratorでパス編集できるベクター輪郭付き</string>
+    <string name="fmt_svg_layers_title">SVG 色別ベクターレイヤー</string>
+    <string name="fmt_svg_layers_desc">色ごとにグループ化された100%ベクターデータ</string>
+    <string name="fmt_svg_silhouette_title">SVG シルエット</string>
+    <string name="fmt_svg_silhouette_desc">カッティングマシンやロゴ向けの単一ベクターパス</string>
+    <string name="label_svg_colors">ベクター色レイヤー数: %1$d</string>
+    <string name="action_save_device">保存</string>
+    <string name="action_save_share">保存して共有</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ultra HD、編集可能SVG、スタジオ効果を解放</string>
+    <string name="pro_permanent_active">永久Pro有効 — 広告なしで無制限書き出し！</string>
+    <string name="pro_pass_active">無料24時間Proパス有効（残り%1$d時間）</string>
+    <string name="pro_benefit_no_ads">広告なし — バナー広告・全画面広告をすべて非表示</string>
+    <string name="pro_benefit_hd">フル解像度PNG Ultra HD・無劣化WebP書き出し</string>
+    <string name="pro_benefit_svg">編集可能SVG：クリップパス・色別レイヤー・シルエット</string>
+    <string name="pro_benefit_style">ステッカー枠線・スタジオシャドウ・グラデーション背景</string>
+    <string name="pro_benefit_offline">100%端末内AI — サブスク不要の買い切り</string>
+    <string name="pro_cta_watch_ad">短い動画を見る • 24時間無料Proパス</string>
+    <string name="pro_cta_loading_ad">動画を読み込み中…</string>
+    <string name="pro_cta_buy_forever">Proを永久アンロック — %1$s</string>
+    <string name="pro_restore">購入を復元</string>
+    <string name="pro_continue_free">無料で続ける</string>
+    <string name="pro_pass_granted">24時間Proパスを有効にしました！HD・SVG・広告なしが使えます。</string>
+    <string name="pro_ad_unavailable">広告を読み込めません (%1$s)。通信環境を確認するかProをご利用ください。</string>
+    <string name="pro_reason_format">%1$sはPro機能です。24時間無料または買い切りで解放できます！</string>
+    <string name="pro_reason_style">Proスタイル（枠線・影・カスタム背景）が有効です。</string>
+    <string name="pro_debug_title">Proデバッグ切替</string>
+    <string name="pro_debug_desc">DebugビルドでPro機能をローカルテスト</string>
+</resources>

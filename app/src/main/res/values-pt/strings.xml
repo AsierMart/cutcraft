@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Removedor de Fundo IA Offline &amp; Estúdio Vetorial</string>
+
+    <string name="home_badge_offline">IA 100% Offline • Sem envio para a nuvem</string>
+    <string name="home_headline">Recorte qualquer objeto.\nExporte pronto para editar.</string>
+    <string name="home_subheadline">Toque para manter ou apagar detalhes com IA local MobileSAM. Exporte em PNG transparente, WebP ou SVG vetorial editável.</string>
+    <string name="action_pick_gallery">Escolher da Galeria</string>
+    <string name="action_take_photo">Tirar uma Foto</string>
+    <string name="action_try_demo">Testar com imagem de exemplo</string>
+    <string name="action_help">Como funciona</string>
+    <string name="home_pill_png">PNG Transparente</string>
+    <string name="home_pill_svg">SVG Editável</string>
+    <string name="home_pill_private">100% Privado</string>
+
+    <string name="onboarding_title">Como funciona o CutCraft</string>
+    <string name="onboarding_subtitle">Remova fundos 100% offline em 3 toques — sem enviar fotos para a nuvem.</string>
+    <string name="onboarding_before">Original</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Escolha ou compartilhe uma foto</string>
+    <string name="onboarding_step1_desc">Abra da Galeria, tire uma foto ou compartilhe direto de outro app.</string>
+    <string name="onboarding_step2_title">2. Ajuste com IA (+ / -)</string>
+    <string name="onboarding_step2_desc">A IA seleciona o objeto automaticamente. Toque + para manter ou - para apagar.</string>
+    <string name="onboarding_step3_title">3. Exporte pronto para editar</string>
+    <string name="onboarding_step3_desc">Salve PNG transparente, WebP ou SVG vetorial editável com Auto-Trim.</string>
+    <string name="onboarding_cta_demo">Testar imagem de exemplo</string>
+    <string name="onboarding_cta_start">Começar com minha foto</string>
+
+    <string name="action_new_photo">Nova</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_compare">Original</string>
+    <string name="action_export">Exportar</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">GRÁTIS</string>
+
+    <string name="status_encoding">Analisando foto offline com IA…</string>
+    <string name="status_refining">Atualizando seleção…</string>
+    <string name="status_exporting">Gerando arquivo editável…</string>
+    <string name="status_hint_tap">Toque no objeto para manter (+) ou no fundo para apagar (-)</string>
+    <string name="status_export_saved">Salvo em %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Não foi possível carregar esta imagem.</string>
+    <string name="error_ai_failed">Erro de IA: %1$s</string>
+    <string name="error_export_failed">Falha ao exportar: %1$s</string>
+
+    <string name="tab_select">IA e Pincel</string>
+    <string name="tab_edges">Bordas</string>
+    <string name="tab_style">Estilo</string>
+
+    <string name="tool_ai_keep">IA Manter +</string>
+    <string name="tool_ai_remove">IA Apagar -</string>
+    <string name="tool_brush_restore">Pincel +</string>
+    <string name="tool_brush_erase">Borracha -</string>
+    <string name="action_auto_subject">Auto Objeto</string>
+    <string name="action_invert">Inverter</string>
+    <string name="action_clear_edits">Reiniciar</string>
+    <string name="label_brush_size">Tamanho do pincel</string>
+
+    <string name="label_edge_shift">Ajuste de borda (contrair / expandir)</string>
+    <string name="label_edge_feather">Suavização de bordas</string>
+    <string name="label_auto_trim">Recorte automático de margens (Trim)</string>
+    <string name="label_auto_trim_desc">Recorta rente ao objeto para arrastar direto no Canva ou Figma</string>
+
+    <string name="label_background">Fundo</string>
+    <string name="bg_transparent">Transparente</string>
+    <string name="bg_white">Branco</string>
+    <string name="bg_dark">Escuro</string>
+    <string name="bg_blue">Céu</string>
+    <string name="bg_gradient">Gradiente</string>
+    <string name="label_sticker_outline">Borda tipo sticker</string>
+    <string name="outline_none">Sem borda</string>
+    <string name="outline_thin">Fina</string>
+    <string name="outline_medium">Média</string>
+    <string name="outline_thick">Grossa</string>
+    <string name="label_drop_shadow">Sombra de estúdio</string>
+
+    <string name="export_title">Exportar imagem editável</string>
+    <string name="export_subtitle">Escolha o formato para Photoshop, Figma, Canva, Illustrator ou Stickers</string>
+    <string name="fmt_png_std_title">PNG Transparente (Padrão)</string>
+    <string name="fmt_png_std_desc">Transparência limpa até 1080px — Grátis</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Original)</string>
+    <string name="fmt_png_hd_desc">Resolução original completa sem perda</string>
+    <string name="fmt_webp_title">WebP Transparente sem perda</string>
+    <string name="fmt_webp_desc">Arquivo leve ideal para web, apps e stickers</string>
+    <string name="fmt_svg_mask_title">SVG Recorte Editável (Clip-Path)</string>
+    <string name="fmt_svg_mask_desc">Contorno vetorial editável + recorte para Figma e Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Vetorial por Camadas</string>
+    <string name="fmt_svg_layers_desc">100% vetorial escalável separado por cores</string>
+    <string name="fmt_svg_silhouette_title">SVG Silhueta Pura</string>
+    <string name="fmt_svg_silhouette_desc">Um único traçado limpo para Cricut, plotter e logos</string>
+    <string name="label_svg_colors">Camadas de cor vetoriais: %1$d</string>
+    <string name="action_save_device">Salvar</string>
+    <string name="action_save_share">Salvar e Compartilhar</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Desbloqueie Ultra HD, SVG Vetorial e Efeitos Pro</string>
+    <string name="pro_permanent_active">Pro permanente ativo — Exportações ilimitadas sem anúncios!</string>
+    <string name="pro_pass_active">Passe Pro Grátis 24h ativo (%1$dh restantes)</string>
+    <string name="pro_benefit_no_ads">Sem anúncios — remove banners e intersticiais</string>
+    <string name="pro_benefit_hd">Exportação PNG Ultra HD (original) e WebP sem perda</string>
+    <string name="pro_benefit_svg">SVG editável: clip-path, camadas de cor e silhueta</string>
+    <string name="pro_benefit_style">Borda sticker, sombra de estúdio e fundos gradientes</string>
+    <string name="pro_benefit_offline">IA 100% no dispositivo — pagamento único, sem mensalidades</string>
+    <string name="pro_cta_watch_ad">Ver 1 vídeo curto • Passe Pro Grátis 24h</string>
+    <string name="pro_cta_loading_ad">Carregando vídeo…</string>
+    <string name="pro_cta_buy_forever">Desbloquear Pro para sempre — %1$s</string>
+    <string name="pro_restore">Restaurar compra</string>
+    <string name="pro_continue_free">Continuar grátis</string>
+    <string name="pro_pass_granted">Passe Pro 24h ativado! HD, SVG e sem anúncios liberados.</string>
+    <string name="pro_ad_unavailable">Anúncio indisponível (%1$s). Verifique a conexão ou desbloqueie Pro.</string>
+    <string name="pro_reason_format">%1$s é um recurso Pro. Desbloqueie 24h grátis ou para sempre!</string>
+    <string name="pro_reason_style">Estilos Pro (borda sticker, sombra ou fundo) estão ativos.</string>
+    <string name="pro_debug_title">Simular Pro (Debug)</string>
+    <string name="pro_debug_desc">Testar recursos Pro localmente em compilações Debug</string>
+</resources>

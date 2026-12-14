@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">إزالة الخلفية بالذكاء الاصطناعي بدون إنترنت واستوديو فيكتور</string>
+
+    <string name="home_badge_offline">ذكاء اصطناعي 100% بدون إنترنت • لا رفع للسحابة</string>
+    <string name="home_headline">اقصص أي عنصر بدقة.\nصدّره جاهزاً للتعديل.</string>
+    <string name="home_subheadline">انقر للاحتفاظ بأي تفصيل أو إزالته باستخدام MobileSAM محلياً. صدّر بصيغة PNG شفاف أو WebP أو SVG فيكتور قابل للتعديل.</string>
+    <string name="action_pick_gallery">اختر من المعرض</string>
+    <string name="action_take_photo">التقط صورة</string>
+    <string name="action_try_demo">جرّب بصورة مثال</string>
+    <string name="action_help">كيف يعمل</string>
+    <string name="home_pill_png">PNG شفاف</string>
+    <string name="home_pill_svg">SVG قابل للتعديل</string>
+    <string name="home_pill_private">100% خاص</string>
+
+    <string name="onboarding_title">كيف يعمل CutCraft</string>
+    <string name="onboarding_subtitle">أزل الخلفيات 100% بدون إنترنت في 3 خطوات — دون رفع صورك.</string>
+    <string name="onboarding_before">الأصلية</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. اختر أو شارك صورة</string>
+    <string name="onboarding_step1_desc">افتح من المعرض أو التقط صورة أو شارك مباشرة من تطبيق آخر.</string>
+    <string name="onboarding_step2_title">2. عدّل بالذكاء الاصطناعي (+ / -)</string>
+    <string name="onboarding_step2_desc">يحدد الذكاء الاصطناعي العنصر تلقائياً. انقر + للإضافة أو - للإزالة.</string>
+    <string name="onboarding_step3_title">3. صدّر جاهزاً للتعديل</string>
+    <string name="onboarding_step3_desc">احفظ PNG شفاف أو WebP أو SVG فيكتور مع قص تلقائي للحواف.</string>
+    <string name="onboarding_cta_demo">جرّب صورة المثال</string>
+    <string name="onboarding_cta_start">ابدأ بصورتي</string>
+
+    <string name="action_new_photo">جديد</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_compare">الأصل</string>
+    <string name="action_export">تصدير</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">مجاني</string>
+
+    <string name="status_encoding">جارٍ تحليل الصورة محلياً بالذكاء الاصطناعي…</string>
+    <string name="status_refining">جارٍ تحديث التحديد…</string>
+    <string name="status_exporting">جارٍ إنشاء الملف القابل للتعديل…</string>
+    <string name="status_hint_tap">انقر على العنصر للإبقاء (+) أو الخلفية للإزالة (-)</string>
+    <string name="status_export_saved">تم الحفظ في %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">تعذر تحميل هذه الصورة.</string>
+    <string name="error_ai_failed">خطأ في الذكاء الاصطناعي: %1$s</string>
+    <string name="error_export_failed">فشل التصدير: %1$s</string>
+
+    <string name="tab_select">الذكاء والفرشاة</string>
+    <string name="tab_edges">الحواف</string>
+    <string name="tab_style">النمط</string>
+
+    <string name="tool_ai_keep">إبقاء +</string>
+    <string name="tool_ai_remove">إزالة -</string>
+    <string name="tool_brush_restore">فرشاة +</string>
+    <string name="tool_brush_erase">ممحاة -</string>
+    <string name="action_auto_subject">تحديد تلقائي</string>
+    <string name="action_invert">عكس</string>
+    <string name="action_clear_edits">إعادة ضبط</string>
+    <string name="label_brush_size">حجم الفرشاة</string>
+
+    <string name="label_edge_shift">تضييق / توسيع الحواف</string>
+    <string name="label_edge_feather">تنعيم الحواف</string>
+    <string name="label_auto_trim">قص الهوامش الشفافة تلقائياً</string>
+    <string name="label_auto_trim_desc">يقص الصورة بدقة حول العنصر للاستخدام الفوري في Canva و Figma</string>
+
+    <string name="label_background">الخلفية</string>
+    <string name="bg_transparent">شفاف</string>
+    <string name="bg_white">أبيض</string>
+    <string name="bg_dark">داكن</string>
+    <string name="bg_blue">سماوي</string>
+    <string name="bg_gradient">متدرج</string>
+    <string name="label_sticker_outline">حدود ملصق</string>
+    <string name="outline_none">بدون</string>
+    <string name="outline_thin">رفيع</string>
+    <string name="outline_medium">متوسط</string>
+    <string name="outline_thick">سميك</string>
+    <string name="label_drop_shadow">ظل استوديو</string>
+
+    <string name="export_title">تصدير صورة قابلة للتعديل</string>
+    <string name="export_subtitle">اختر الصيغة لـ Photoshop أو Figma أو Canva أو Illustrator</string>
+    <string name="fmt_png_std_title">PNG شفاف (قياسي)</string>
+    <string name="fmt_png_std_desc">شفافية نقية حتى 1080px — مجاني</string>
+    <string name="fmt_png_hd_title">PNG فائق الدقة (أصلي)</string>
+    <string name="fmt_png_hd_desc">الدقة الأصلية الكاملة بدون فقدان جودة</string>
+    <string name="fmt_webp_title">WebP شفاف بدون فقدان</string>
+    <string name="fmt_webp_desc">حجم صغير جداً للويب والتطبيقات والملصقات</string>
+    <string name="fmt_svg_mask_title">SVG مسار قابل للتعديل</string>
+    <string name="fmt_svg_mask_desc">حدود فيكتور قابلة للتعديل لـ Figma و Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG فيكتور بطبقات ألوان</string>
+    <string name="fmt_svg_layers_desc">فيكتور 100% قابل للتكبير مقسم حسب الألوان</string>
+    <string name="fmt_svg_silhouette_title">SVG ظل خالص</string>
+    <string name="fmt_svg_silhouette_desc">مسار واحد نظيف لـ Cricut والقص والشعارات</string>
+    <string name="label_svg_colors">طبقات ألوان الفيكتور: %1$d</string>
+    <string name="action_save_device">حفظ</string>
+    <string name="action_save_share">حفظ ومشاركة</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">افتح الدقة الفائقة وملفات SVG وتأثيرات الاستوديو</string>
+    <string name="pro_permanent_active">Pro الدائم مفعل — تصدير غير محدود بدون إعلانات!</string>
+    <string name="pro_pass_active">بطاقة Pro المجانية 24 ساعة مفعلة (المتبقي %1$d س)</string>
+    <string name="pro_benefit_no_ads">بدون إعلانات — يزيل جميع البنرات والإعلانات البينية</string>
+    <string name="pro_benefit_hd">تصدير PNG فائق الدقة و WebP بدون فقدان</string>
+    <string name="pro_benefit_svg">ملفات SVG قابلة للتعديل: مسار وطبقات ألوان وظل</string>
+    <string name="pro_benefit_style">حدود ملصق وظل استوديو وخلفيات متدرجة</string>
+    <string name="pro_benefit_offline">ذكاء اصطناعي محلي 100% — دفع لمرة واحدة بدون اشتراك</string>
+    <string name="pro_cta_watch_ad">شاهد فيديو قصير • Pro مجاني لمدة 24 ساعة</string>
+    <string name="pro_cta_loading_ad">جارٍ تحميل الفيديو…</string>
+    <string name="pro_cta_buy_forever">افتح Pro مدى الحياة — %1$s</string>
+    <string name="pro_restore">استعادة الشراء</string>
+    <string name="pro_continue_free">المتابعة مجاناً</string>
+    <string name="pro_pass_granted">تم تفعيل Pro لمدة 24 ساعة! HD و SVG وبدون إعلانات جاهزة.</string>
+    <string name="pro_ad_unavailable">الإعلان غير متوفر (%1$s). تحقق من الاتصال أو افتح Pro.</string>
+    <string name="pro_reason_format">%1$s ميزة Pro. افتحها 24 ساعة مجاناً أو مدى الحياة!</string>
+    <string name="pro_reason_style">تم تفعيل تأثيرات Pro (حدود ملصق أو ظل أو خلفية).</string>
+    <string name="pro_debug_title">وضع Pro للتجربة (Debug)</string>
+    <string name="pro_debug_desc">اختبار ميزات Pro محلياً في إصدارات Debug</string>
+</resources>

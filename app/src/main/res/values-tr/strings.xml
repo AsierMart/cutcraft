@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Çevrimdışı Yapay Zeka Arka Plan Silici &amp; Vektör Stüdyosu</string>
+
+    <string name="home_badge_offline" formatted="false">%100 Çevrimdışı YZ • Buluta yükleme yok</string>
+    <string name="home_headline">İstediğin nesneyi kes.\nDüzenlemeye hazır dışa aktar.</string>
+    <string name="home_subheadline">Cihaz içi MobileSAM YZ ile her detayı dokunarak koru veya sil. Şeffaf PNG, WebP veya düzenlenebilir SVG vektör olarak dışa aktar.</string>
+    <string name="action_pick_gallery">Galeriden Seç</string>
+    <string name="action_take_photo">Fotoğraf Çek</string>
+    <string name="action_try_demo">Örnek Fotoğraf ile Dene</string>
+    <string name="action_help">Nasıl çalışır</string>
+    <string name="home_pill_png">Şeffaf PNG</string>
+    <string name="home_pill_svg">Düzenlenebilir SVG</string>
+    <string name="home_pill_private" formatted="false">%100 Gizli</string>
+
+    <string name="onboarding_title">CutCraft Nasıl Çalışır</string>
+    <string name="onboarding_subtitle" formatted="false">3 adımda %100 çevrimdışı arka plan silin — buluta yükleme yok.</string>
+    <string name="onboarding_before">Orijinal</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Fotoğraf seç veya paylaş</string>
+    <string name="onboarding_step1_desc">Galeriden aç, fotoğraf çek veya başka bir uygulamadan doğrudan paylaş.</string>
+    <string name="onboarding_step2_title">2. YZ ile dokun (+ / -)</string>
+    <string name="onboarding_step2_desc">YZ ana nesneyi otomatik seçer. Korumak için + veya silmek için - dokun.</string>
+    <string name="onboarding_step3_title">3. Düzenlemeye hazır dışa aktar</string>
+    <string name="onboarding_step3_desc">Otomatik kırpma ile şeffaf PNG, WebP veya düzenlenebilir SVG kaydet.</string>
+    <string name="onboarding_cta_demo">Örnek Fotoğrafı Dene</string>
+    <string name="onboarding_cta_start">Kendi Fotoğrafımla Başla</string>
+
+    <string name="action_new_photo">Yeni</string>
+    <string name="action_undo">Geri Al</string>
+    <string name="action_compare">Orijinal</string>
+    <string name="action_export">Dışa Aktar</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">ÜCRETSİZ</string>
+
+    <string name="status_encoding">Fotoğraf çevrimdışı YZ ile analiz ediliyor…</string>
+    <string name="status_refining">Seçim güncelleniyor…</string>
+    <string name="status_exporting">Düzenlenebilir dosya oluşturuluyor…</string>
+    <string name="status_hint_tap">Korumak için nesneye (+), silmek için arka plana (-) dokunun</string>
+    <string name="status_export_saved">%1$s konumuna kaydedildi (%2$dx%3$d)</string>
+    <string name="error_load_image">Bu görsel yüklenemedi.</string>
+    <string name="error_ai_failed">YZ hatası: %1$s</string>
+    <string name="error_export_failed">Dışa aktarma başarısız: %1$s</string>
+
+    <string name="tab_select">YZ &amp; Fırça</string>
+    <string name="tab_edges">Kenarlar</string>
+    <string name="tab_style">Stil</string>
+
+    <string name="tool_ai_keep">YZ Koru +</string>
+    <string name="tool_ai_remove">YZ Sil -</string>
+    <string name="tool_brush_restore">Fırça +</string>
+    <string name="tool_brush_erase">Silgi -</string>
+    <string name="action_auto_subject">Oto Nesne</string>
+    <string name="action_invert">Ters Çevir</string>
+    <string name="action_clear_edits">Sıfırla</string>
+    <string name="label_brush_size">Fırça boyutu</string>
+
+    <string name="label_edge_shift">Kenar daralt / genişlet</string>
+    <string name="label_edge_feather">Kenar yumuşatma</string>
+    <string name="label_auto_trim">Boş kenarları otomatik kırp (Trim)</string>
+    <string name="label_auto_trim_desc">Canva veya Figma\'ya sürüklemek için nesneye göre kırpar</string>
+
+    <string name="label_background">Arka Plan</string>
+    <string name="bg_transparent">Şeffaf</string>
+    <string name="bg_white">Beyaz</string>
+    <string name="bg_dark">Koyu</string>
+    <string name="bg_blue">Gökyüzü</string>
+    <string name="bg_gradient">Gradyan</string>
+    <string name="label_sticker_outline">Çıkartma kenarlığı</string>
+    <string name="outline_none">Yok</string>
+    <string name="outline_thin">İnce</string>
+    <string name="outline_medium">Orta</string>
+    <string name="outline_thick">Kalın</string>
+    <string name="label_drop_shadow">Stüdyo gölgesi</string>
+
+    <string name="export_title">Düzenlenebilir görseli dışa aktar</string>
+    <string name="export_subtitle">Photoshop, Figma, Canva, Illustrator veya çıkartmalar için format seçin</string>
+    <string name="fmt_png_std_title">Şeffaf PNG (Standart)</string>
+    <string name="fmt_png_std_desc">1080px\'e kadar net şeffaflık — Ücretsiz</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Orijinal)</string>
+    <string name="fmt_png_hd_desc">Tam orijinal çözünürlük, kayıpsız</string>
+    <string name="fmt_webp_title">Kayıpsız Şeffaf WebP</string>
+    <string name="fmt_webp_desc">Web, uygulamalar ve çıkartmalar için küçük dosya</string>
+    <string name="fmt_svg_mask_title">Düzenlenebilir SVG Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Figma ve Illustrator için düzenlenebilir vektör kontur</string>
+    <string name="fmt_svg_layers_title">SVG Vektör Renk Katmanları</string>
+    <string name="fmt_svg_layers_desc" formatted="false">Renklere ayrılmış %100 ölçeklenebilir vektör</string>
+    <string name="fmt_svg_silhouette_title">SVG Saf Silüet</string>
+    <string name="fmt_svg_silhouette_desc">Cricut, kesim makineleri ve logolar için tek temiz yol</string>
+    <string name="label_svg_colors">Vektör renk katmanı: %1$d</string>
+    <string name="action_save_device">Kaydet</string>
+    <string name="action_save_share">Kaydet &amp; Paylaş</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ultra HD, Düzenlenebilir SVG &amp; Stüdyo Efektlerini Açın</string>
+    <string name="pro_permanent_active">Kalıcı Pro aktif — Reklamsız sınırsız dışa aktarma!</string>
+    <string name="pro_pass_active">Ücretsiz 24s Pro Geçişi aktif (%1$ds kaldı)</string>
+    <string name="pro_benefit_no_ads">Reklamsız — banner ve geçiş reklamlarını kaldırır</string>
+    <string name="pro_benefit_hd">Tam Ultra HD PNG ve kayıpsız WebP dışa aktarma</string>
+    <string name="pro_benefit_svg">Düzenlenebilir SVG: clip-path, renk katmanları ve silüet</string>
+    <string name="pro_benefit_style">Çıkartma kenarlığı, stüdyo gölgesi ve gradyan arka plan</string>
+    <string name="pro_benefit_offline" formatted="false">%100 cihaz içi YZ — aboneliksiz tek seferlik ödeme</string>
+    <string name="pro_cta_watch_ad">1 kısa video izle • Ücretsiz 24s Pro</string>
+    <string name="pro_cta_loading_ad">Video yükleniyor…</string>
+    <string name="pro_cta_buy_forever">Pro\'yu Ömür Boyu Aç — %1$s</string>
+    <string name="pro_restore">Satın alımı geri yükle</string>
+    <string name="pro_continue_free">Ücretsiz devam et</string>
+    <string name="pro_pass_granted">24s Pro aktif! HD, SVG ve reklamsız kullanım hazır.</string>
+    <string name="pro_ad_unavailable">Reklam şu an hazır değil (%1$s). Bağlantıyı kontrol edin veya Pro alın.</string>
+    <string name="pro_reason_format">%1$s bir Pro özelliğidir. 24s ücretsiz veya ömür boyu açın!</string>
+    <string name="pro_reason_style">Pro stilleri (çıkartma kenarlığı, gölge veya arka plan) aktif.</string>
+    <string name="pro_debug_title">Pro Modu (Debug)</string>
+    <string name="pro_debug_desc">Debug derlemelerinde Pro özellikleri yerel olarak test edin</string>
+</resources>

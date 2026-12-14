@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">ऑफ़लाइन AI बैकग्राउंड रिमूवर और वेक्टर स्टूडियो</string>
+
+    <string name="home_badge_offline">100% ऑफ़लाइन AI • कोई क्लाउड अपलोड नहीं</string>
+    <string name="home_headline">कोई भी ऑब्जेक्ट काटें।\nएडिट के लिए तैयार एक्सपोर्ट करें।</string>
+    <string name="home_subheadline">ऑन-डिवाइस MobileSAM AI के साथ हर हिस्से को टैप करके रखें या हटाएँ। पारदर्शी PNG, WebP या एडिटेबल SVG वेक्टर एक्सपोर्ट करें।</string>
+    <string name="action_pick_gallery">गैलरी से चुनें</string>
+    <string name="action_take_photo">फ़ोटो लें</string>
+    <string name="action_try_demo">उदाहरण फ़ोटो आज़माएँ</string>
+    <string name="action_help">कैसे काम करता है</string>
+    <string name="home_pill_png">पारदर्शी PNG</string>
+    <string name="home_pill_svg">एडिटेबल SVG</string>
+    <string name="home_pill_private">100% प्राइवेट</string>
+
+    <string name="onboarding_title">CutCraft कैसे काम करता है</string>
+    <string name="onboarding_subtitle">3 टैप में 100% ऑफ़लाइन बैकग्राउंड हटाएँ — बिना क्लाउड के।</string>
+    <string name="onboarding_before">मूल</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. फ़ोटो चुनें या शेयर करें</string>
+    <string name="onboarding_step1_desc">गैलरी से खोलें, फ़ोटो खींचें या किसी अन्य ऐप से सीधे शेयर करें।</string>
+    <string name="onboarding_step2_title">2. AI के साथ टैप करें (+ / -)</string>
+    <string name="onboarding_step2_desc">AI मुख्य ऑब्जेक्ट अपने आप चुनता है। जोड़ने के लिए + या हटाने के लिए - टैप करें।</string>
+    <string name="onboarding_step3_title">3. एडिट के लिए एक्सपोर्ट करें</string>
+    <string name="onboarding_step3_desc">ऑटो-ट्रिम के साथ पारदर्शी PNG, WebP या एडिटेबल SVG सेव करें।</string>
+    <string name="onboarding_cta_demo">उदाहरण फ़ोटो आज़माएँ</string>
+    <string name="onboarding_cta_start">अपनी फ़ोटो से शुरू करें</string>
+
+    <string name="action_new_photo">नया</string>
+    <string name="action_undo">पूर्ववत</string>
+    <string name="action_compare">मूल</string>
+    <string name="action_export">एक्सपोर्ट</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">मुफ़्त</string>
+
+    <string name="status_encoding">AI के साथ फ़ोटो ऑफ़लाइन विश्लेषित हो रही है…</string>
+    <string name="status_refining">चयन अपडेट हो रहा है…</string>
+    <string name="status_exporting">एडिटेबल फ़ाइल बन रही है…</string>
+    <string name="status_hint_tap">रखने के लिए ऑब्जेक्ट (+) या हटाने के लिए बैकग्राउंड (-) पर टैप करें</string>
+    <string name="status_export_saved">%1$s में सेव हुआ (%2$dx%3$d)</string>
+    <string name="error_load_image">यह छवि लोड नहीं हो सकी।</string>
+    <string name="error_ai_failed">AI त्रुटि: %1$s</string>
+    <string name="error_export_failed">एक्सपोर्ट विफल: %1$s</string>
+
+    <string name="tab_select">AI और ब्रश</string>
+    <string name="tab_edges">किनारे</string>
+    <string name="tab_style">स्टाइल</string>
+
+    <string name="tool_ai_keep">AI रखें +</string>
+    <string name="tool_ai_remove">AI हटाएँ -</string>
+    <string name="tool_brush_restore">ब्रश +</string>
+    <string name="tool_brush_erase">इरेज़र -</string>
+    <string name="action_auto_subject">ऑटो ऑब्जेक्ट</string>
+    <string name="action_invert">उलटें</string>
+    <string name="action_clear_edits">रीसेट</string>
+    <string name="label_brush_size">ब्रश का आकार</string>
+
+    <string name="label_edge_shift">किनारा संकीर्ण / विस्तारित करें</string>
+    <string name="label_edge_feather">किनारा स्मूदनेस</string>
+    <string name="label_auto_trim">पारदर्शी मार्जिन ऑटो-ट्रिम करें</string>
+    <string name="label_auto_trim_desc">Canva या Figma में तुरंत उपयोग के लिए ऑब्जेक्ट के चारों ओर क्रॉप करता है</string>
+
+    <string name="label_background">बैकग्राउंड</string>
+    <string name="bg_transparent">पारदर्शी</string>
+    <string name="bg_white">सफ़ेद</string>
+    <string name="bg_dark">डार्क</string>
+    <string name="bg_blue">आसमानी</string>
+    <string name="bg_gradient">ग्रेडिएंट</string>
+    <string name="label_sticker_outline">स्टिकर बॉर्डर</string>
+    <string name="outline_none">कोई नहीं</string>
+    <string name="outline_thin">पतला</string>
+    <string name="outline_medium">मध्यम</string>
+    <string name="outline_thick">मोटा</string>
+    <string name="label_drop_shadow">स्टूडियो छाया</string>
+
+    <string name="export_title">एडिटेबल छवि एक्सपोर्ट करें</string>
+    <string name="export_subtitle">Photoshop, Figma, Canva, Illustrator या स्टिकर के लिए फ़ॉर्मेट चुनें</string>
+    <string name="fmt_png_std_title">पारदर्शी PNG (स्टैंडर्ड)</string>
+    <string name="fmt_png_std_desc">1080px तक साफ़ पारदर्शिता — मुफ़्त</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (मूल)</string>
+    <string name="fmt_png_hd_desc">पूर्ण मूल रिज़ॉल्यूशन, लॉसलेस</string>
+    <string name="fmt_webp_title">लॉसलेस पारदर्शी WebP</string>
+    <string name="fmt_webp_desc">वेब, ऐप और स्टिकर के लिए छोटा फ़ाइल आकार</string>
+    <string name="fmt_svg_mask_title">एडिटेबल SVG क्लिप-पाथ</string>
+    <string name="fmt_svg_mask_desc">Figma और Illustrator के लिए एडिटेबल वेक्टर आउटलाइन</string>
+    <string name="fmt_svg_layers_title">SVG वेक्टर कलर लेयर्स</string>
+    <string name="fmt_svg_layers_desc">रंग के अनुसार समूहबद्ध 100% स्केलेबल वेक्टर</string>
+    <string name="fmt_svg_silhouette_title">SVG शुद्ध सिल्हूट</string>
+    <string name="fmt_svg_silhouette_desc">Cricut, कटर और लोगो के लिए एक साफ़ वेक्टर पाथ</string>
+    <string name="label_svg_colors">वेक्टर रंग लेयर्स: %1$d</string>
+    <string name="action_save_device">सेव करें</string>
+    <string name="action_save_share">सेव और शेयर</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ultra HD, एडिटेबल SVG और स्टूडियो इफ़ेक्ट्स अनलॉक करें</string>
+    <string name="pro_permanent_active">स्थायी Pro सक्रिय — बिना विज्ञापन असीमित एक्सपोर्ट!</string>
+    <string name="pro_pass_active">मुफ़्त 24 घंटे Pro पास सक्रिय (%1$d घंटे शेष)</string>
+    <string name="pro_benefit_no_ads">विज्ञापन-मुक्त — सभी बैनर और इंटरस्टिशियल विज्ञापन हटाता है</string>
+    <string name="pro_benefit_hd">पूर्ण Ultra HD PNG और लॉसलेस WebP एक्सपोर्ट</string>
+    <string name="pro_benefit_svg">एडिटेबल SVG: क्लिप-पाथ, कलर लेयर्स और सिल्हूट</string>
+    <string name="pro_benefit_style">स्टिकर बॉर्डर, स्टूडियो छाया और ग्रेडिएंट बैकग्राउंड</string>
+    <string name="pro_benefit_offline">100% ऑन-डिवाइस AI — एकमुश्त भुगतान, कोई सब्सक्रिप्शन नहीं</string>
+    <string name="pro_cta_watch_ad">1 छोटा वीडियो देखें • मुफ़्त 24 घंटे Pro</string>
+    <string name="pro_cta_loading_ad">वीडियो लोड हो रहा है…</string>
+    <string name="pro_cta_buy_forever">हमेशा के लिए Pro अनलॉक करें — %1$s</string>
+    <string name="pro_restore">खरीदारी पुनर्स्थापित करें</string>
+    <string name="pro_continue_free">मुफ़्त जारी रखें</string>
+    <string name="pro_pass_granted">24 घंटे Pro पास सक्रिय! HD, SVG और विज्ञापन-मुक्त अनुभव तैयार।</string>
+    <string name="pro_ad_unavailable">विज्ञापन उपलब्ध नहीं (%1$s)। नेटवर्क जाँचें या Pro अनलॉक करें।</string>
+    <string name="pro_reason_format">%1$s एक Pro सुविधा है। 24 घंटे मुफ़्त या हमेशा के लिए अनलॉक करें!</string>
+    <string name="pro_reason_style">Pro स्टाइल (स्टिकर बॉर्डर, छाया या बैकग्राउंड) सक्षम हैं।</string>
+    <string name="pro_debug_title">Pro मोड (Debug)</string>
+    <string name="pro_debug_desc">Debug बिल्ड में Pro सुविधाओं का स्थानीय परीक्षण करें</string>
+</resources>

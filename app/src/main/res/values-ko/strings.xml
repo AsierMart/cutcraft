@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">오프라인 AI 배경 제거 &amp; 벡터 스튜디오</string>
+
+    <string name="home_badge_offline">100% 오프라인 AI • 클라우드 업로드 없음</string>
+    <string name="home_headline">원하는 개체만 깔끔하게.\n바로 편집 가능하게 내보내기.</string>
+    <string name="home_subheadline">기기 내 MobileSAM AI로 터치 한 번에 정교하게 선택·제거하세요. 투명 PNG, WebP, 편집 가능한 SVG 벡터로 저장합니다.</string>
+    <string name="action_pick_gallery">갤러리에서 선택</string>
+    <string name="action_take_photo">사진 촬영</string>
+    <string name="action_try_demo">샘플 이미지로 체험하기</string>
+    <string name="action_help">사용 방법</string>
+    <string name="home_pill_png">투명 PNG</string>
+    <string name="home_pill_svg">편집 가능 SVG</string>
+    <string name="home_pill_private">100% 보안</string>
+
+    <string name="onboarding_title">CutCraft 사용 방법</string>
+    <string name="onboarding_subtitle">클라우드 업로드 없이 3단계로 100% 오프라인 배경 제거.</string>
+    <string name="onboarding_before">원본</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. 사진 선택 또는 공유</string>
+    <string name="onboarding_step1_desc">갤러리에서 열거나 촬영하고, 다른 앱에서 바로 공유하세요.</string>
+    <string name="onboarding_step2_title">2. AI 터치로 정밀 보정 (+ / -)</string>
+    <string name="onboarding_step2_desc">AI가 주요 대상을 자동 선택합니다. 남길 곳은 +, 지울 곳은 -를 탭하세요.</string>
+    <string name="onboarding_step3_title">3. 편집용 파일로 내보내기</string>
+    <string name="onboarding_step3_desc">자동 여백 자르기가 적용된 투명 PNG, WebP, SVG 벡터를 저장하세요.</string>
+    <string name="onboarding_cta_demo">샘플 사진 체험하기</string>
+    <string name="onboarding_cta_start">내 사진으로 시작</string>
+
+    <string name="action_new_photo">새 사진</string>
+    <string name="action_undo">실행 취소</string>
+    <string name="action_compare">원본</string>
+    <string name="action_export">내보내기</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">무료</string>
+
+    <string name="status_encoding">오프라인 AI로 사진 분석 중…</string>
+    <string name="status_refining">선택 영역 업데이트 중…</string>
+    <string name="status_exporting">편집용 파일 생성 중…</string>
+    <string name="status_hint_tap">남길 개체는 (+), 지울 배경은 (-)를 탭하세요</string>
+    <string name="status_export_saved">%1$s에 저장됨 (%2$dx%3$d)</string>
+    <string name="error_load_image">이미지를 불러올 수 없습니다.</string>
+    <string name="error_ai_failed">AI 오류: %1$s</string>
+    <string name="error_export_failed">내보내기 실패: %1$s</string>
+
+    <string name="tab_select">AI &amp; 브러시</string>
+    <string name="tab_edges">경계</string>
+    <string name="tab_style">스타일</string>
+
+    <string name="tool_ai_keep">AI 유지 +</string>
+    <string name="tool_ai_remove">AI 지우기 -</string>
+    <string name="tool_brush_restore">브러시 +</string>
+    <string name="tool_brush_erase">지우개 -</string>
+    <string name="action_auto_subject">자동 선택</string>
+    <string name="action_invert">반전</string>
+    <string name="action_clear_edits">초기화</string>
+    <string name="label_brush_size">브러시 크기</string>
+
+    <string name="label_edge_shift">경계 축소 / 확장</string>
+    <string name="label_edge_feather">경계 부드럽게</string>
+    <string name="label_auto_trim">투명 여백 자동 자르기</string>
+    <string name="label_auto_trim_desc">Canva나 Figma에 바로 쓸 수 있게 개체에 맞춰 자릅니다</string>
+
+    <string name="label_background">배경</string>
+    <string name="bg_transparent">투명</string>
+    <string name="bg_white">흰색</string>
+    <string name="bg_dark">다크</string>
+    <string name="bg_blue">스카이</string>
+    <string name="bg_gradient">그라데이션</string>
+    <string name="label_sticker_outline">스티커 테두리</string>
+    <string name="outline_none">없음</string>
+    <string name="outline_thin">얇게</string>
+    <string name="outline_medium">보통</string>
+    <string name="outline_thick">굵게</string>
+    <string name="label_drop_shadow">스튜디오 그림자</string>
+
+    <string name="export_title">편집 가능한 이미지 내보내기</string>
+    <string name="export_subtitle">Photoshop, Figma, Canva, Illustrator, 스티커용 형식 선택</string>
+    <string name="fmt_png_std_title">투명 PNG (표준)</string>
+    <string name="fmt_png_std_desc">최대 1080px 깔끔한 투명 배경 — 무료</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (원본)</string>
+    <string name="fmt_png_hd_desc">원본 해상도 그대로 무손실 저장</string>
+    <string name="fmt_webp_title">무손실 투명 WebP</string>
+    <string name="fmt_webp_desc">웹·앱·스티커에 최적화된 가벼운 용량</string>
+    <string name="fmt_svg_mask_title">SVG 편집 가능 클립 패스</string>
+    <string name="fmt_svg_mask_desc">Figma·Illustrator용 편집 가능 벡터 외곽선</string>
+    <string name="fmt_svg_layers_title">SVG 색상별 벡터 레이어</string>
+    <string name="fmt_svg_layers_desc">색상별로 그룹화된 100% 확장 가능 벡터</string>
+    <string name="fmt_svg_silhouette_title">SVG 순수 실루엣</string>
+    <string name="fmt_svg_silhouette_desc">Cricut, 커팅 플로터, 로고용 단일 벡터 패스</string>
+    <string name="label_svg_colors">벡터 색상 레이어: %1$d</string>
+    <string name="action_save_device">저장</string>
+    <string name="action_save_share">저장 및 공유</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ultra HD, 편집 가능 SVG 및 스튜디오 효과 잠금 해제</string>
+    <string name="pro_permanent_active">영구 Pro 활성화 — 광고 없이 무제한 내보내기!</string>
+    <string name="pro_pass_active">무료 24시간 Pro 패스 활성화 (%1$d시간 남음)</string>
+    <string name="pro_benefit_no_ads">광고 제거 — 배너 및 전면 광고 완전 제거</string>
+    <string name="pro_benefit_hd">원본 해상도 PNG Ultra HD 및 무손실 WebP</string>
+    <string name="pro_benefit_svg">편집 가능 SVG: 클립 패스, 색상 레이어, 실루엣</string>
+    <string name="pro_benefit_style">스티커 테두리, 스튜디오 그림자, 그라데이션 배경</string>
+    <string name="pro_benefit_offline">100% 기기 내 AI — 구독 없는 평생 1회 결제</string>
+    <string name="pro_cta_watch_ad">짧은 영상 1개 보기 • 24시간 무료 Pro</string>
+    <string name="pro_cta_loading_ad">영상 불러오는 중…</string>
+    <string name="pro_cta_buy_forever">Pro 평생 잠금 해제 — %1$s</string>
+    <string name="pro_restore">구매 복원</string>
+    <string name="pro_continue_free">무료로 계속</string>
+    <string name="pro_pass_granted">24시간 Pro 활성화! HD, SVG 및 광고 제거가 적용되었습니다.</string>
+    <string name="pro_ad_unavailable">광고를 불러올 수 없습니다 (%1$s). 연결을 확인하거나 Pro를 이용하세요.</string>
+    <string name="pro_reason_format">%1$s은(는) Pro 기능입니다. 24시간 무료 또는 평생 잠금 해제하세요!</string>
+    <string name="pro_reason_style">Pro 스타일(스티커 테두리, 그림자 또는 배경)이 적용되었습니다.</string>
+    <string name="pro_debug_title">Pro 디버그 전환</string>
+    <string name="pro_debug_desc">Debug 빌드에서 Pro 기능을 로컬로 테스트</string>
+</resources>

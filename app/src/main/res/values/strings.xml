@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Offline AI Background Remover &amp; Vector Studio</string>
+
+    <!-- Landing / Home -->
+    <string name="home_badge_offline">100% Offline AI • Zero Cloud Uploads</string>
+    <string name="home_headline">Cut out any object.\nExport ready to edit.</string>
+    <string name="home_subheadline">Tap to keep or remove any detail with on-device MobileSAM AI. Export crisp transparent PNG, WebP, or editable SVG vectors.</string>
+    <string name="action_pick_gallery">Choose from Gallery</string>
+    <string name="action_take_photo">Take a Photo</string>
+    <string name="action_try_demo">Try Built-in Sample Photo</string>
+    <string name="action_help">How it works</string>
+    <string name="home_pill_png">Transparent PNG</string>
+    <string name="home_pill_svg">Editable SVG</string>
+    <string name="home_pill_private">100% Private</string>
+
+    <!-- Onboarding / Usage example -->
+    <string name="onboarding_title">How CutCraft Works</string>
+    <string name="onboarding_subtitle">Remove backgrounds 100% offline in 3 taps — zero cloud uploads.</string>
+    <string name="onboarding_before">Original</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Pick or share any photo</string>
+    <string name="onboarding_step1_desc">Open from Gallery, take a photo, or share directly from another app.</string>
+    <string name="onboarding_step2_title">2. Tap with AI (+ / -)</string>
+    <string name="onboarding_step2_desc">AI auto-selects the main subject. Tap + to keep or - to erase any detail.</string>
+    <string name="onboarding_step3_title">3. Export ready to edit</string>
+    <string name="onboarding_step3_desc">Save transparent PNG, WebP, or editable SVG vector files with Auto-Trim.</string>
+    <string name="onboarding_cta_demo">Try Sample Photo</string>
+    <string name="onboarding_cta_start">Start with My Photo</string>
+
+    <!-- Top bar & common -->
+    <string name="action_new_photo">New</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_compare">Original</string>
+    <string name="action_export">Export</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">FREE</string>
+
+    <!-- Status messages -->
+    <string name="status_encoding">Analyzing photo offline with AI…</string>
+    <string name="status_refining">Updating selection…</string>
+    <string name="status_exporting">Generating editable file…</string>
+    <string name="status_hint_tap">Slide or tap over an object to keep (+) or background to erase (-)</string>
+    <string name="status_export_saved">Saved to %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Could not load this image.</string>
+    <string name="error_ai_failed">AI error: %1$s</string>
+    <string name="error_export_failed">Export failed: %1$s</string>
+
+    <!-- Editor Tabs -->
+    <string name="tab_select">AI &amp; Brush</string>
+    <string name="tab_edges">Edges</string>
+    <string name="tab_style">Style</string>
+
+    <!-- Tool modes -->
+    <string name="tool_ai_keep">AI Keep +</string>
+    <string name="tool_ai_remove">AI Erase -</string>
+    <string name="tool_brush_restore">Brush +</string>
+    <string name="tool_brush_erase">Eraser -</string>
+    <string name="action_auto_subject">Auto Subject</string>
+    <string name="action_invert">Invert</string>
+    <string name="action_clear_edits">Reset</string>
+    <string name="label_brush_size">Brush size</string>
+
+    <!-- Edge controls -->
+    <string name="label_edge_shift">Edge tighten / expand</string>
+    <string name="label_edge_feather">Edge smoothness (feather)</string>
+    <string name="label_auto_trim">Auto-trim transparent margins</string>
+    <string name="label_auto_trim_desc">Crops tightly around your object for instant drag-and-drop</string>
+
+    <!-- Style controls -->
+    <string name="label_background">Background</string>
+    <string name="bg_transparent">Transparent</string>
+    <string name="bg_white">White</string>
+    <string name="bg_dark">Studio Dark</string>
+    <string name="bg_blue">Sky</string>
+    <string name="bg_gradient">Gradient</string>
+    <string name="label_sticker_outline">Sticker border</string>
+    <string name="outline_none">None</string>
+    <string name="outline_thin">Thin</string>
+    <string name="outline_medium">Medium</string>
+    <string name="outline_thick">Thick</string>
+    <string name="label_drop_shadow">Studio drop shadow</string>
+
+    <!-- Export sheet -->
+    <string name="export_title">Export Editable Image</string>
+    <string name="export_subtitle">Choose format for Photoshop, Figma, Canva, Illustrator, or Stickers</string>
+    <string name="fmt_png_std_title">PNG Transparent (Standard)</string>
+    <string name="fmt_png_std_desc">Crisp alpha channel up to 1080px — Free</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Original)</string>
+    <string name="fmt_png_hd_desc">Full original resolution, lossless transparency</string>
+    <string name="fmt_webp_title">WebP Transparent Lossless</string>
+    <string name="fmt_webp_desc">Tiny file size for web, apps, and stickers</string>
+    <string name="fmt_svg_mask_title">SVG Editable Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Editable vector outline + cutout for Figma &amp; Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Vector Color Layers</string>
+    <string name="fmt_svg_layers_desc">100% scalable vector paths grouped by color</string>
+    <string name="fmt_svg_silhouette_title">SVG Pure Silhouette</string>
+    <string name="fmt_svg_silhouette_desc">Single clean vector path for Cricut, logos &amp; stencils</string>
+    <string name="label_svg_colors">Vector color layers: %1$d</string>
+    <string name="action_save_device">Save to Device</string>
+    <string name="action_save_share">Save &amp; Share</string>
+
+    <!-- Monetization / Pro Sheet -->
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Unlock Ultra HD, Editable SVG Vectors &amp; Studio Effects</string>
+    <string name="pro_permanent_active">Lifetime Pro active — Enjoy unlimited ad-free exports!</string>
+    <string name="pro_pass_active">24h Free Pro Pass active (%1$dh left)</string>
+    <string name="pro_benefit_no_ads">Ad-free experience — removes banner &amp; interstitial ads</string>
+    <string name="pro_benefit_hd">Full original Ultra HD PNG &amp; lossless WebP exports</string>
+    <string name="pro_benefit_svg">Editable SVG outputs: clip-path, multi-color layers &amp; silhouette</string>
+    <string name="pro_benefit_style">Sticker borders, studio drop shadows &amp; gradient backgrounds</string>
+    <string name="pro_benefit_offline">100% on-device AI — pay once, no recurring subscriptions</string>
+    <string name="pro_cta_watch_ad">Watch 1 short video • Free 24h Pro Pass</string>
+    <string name="pro_cta_loading_ad">Loading rewarded video…</string>
+    <string name="pro_cta_buy_forever">Unlock Pro Forever — %1$s (One-time)</string>
+    <string name="pro_restore">Restore purchase</string>
+    <string name="pro_continue_free">Continue Free</string>
+    <string name="pro_pass_granted">24h Pro Pass unlocked! All HD &amp; SVG exports are ready.</string>
+    <string name="pro_ad_unavailable">Ad unavailable right now (%1$s). Check connection or unlock Pro.</string>
+    <string name="pro_reason_format">%1$s is a Pro feature. Unlock 24h free or go Pro forever!</string>
+    <string name="pro_reason_style">Pro styling (sticker outline, shadow, custom backgrounds) is enabled.</string>
+    <string name="pro_debug_title">Debug Pro Override</string>
+    <string name="pro_debug_desc">Test Pro features locally in Debug builds</string>
+</resources>

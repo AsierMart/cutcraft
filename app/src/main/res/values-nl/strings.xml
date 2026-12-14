@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Offline AI Achtergrondverwijderaar &amp; Vectorstudio</string>
+
+    <string name="home_badge_offline">100% Offline AI • Geen cloud-uploads</string>
+    <string name="home_headline">Snijd elk object uit.\nExporteer direct bewerkbaar.</string>
+    <string name="home_subheadline">Tik om details te behouden of wissen met lokale MobileSAM-AI. Exporteer als transparante PNG, WebP of bewerkbare SVG-vector.</string>
+    <string name="action_pick_gallery">Kies uit galerij</string>
+    <string name="action_take_photo">Maak een foto</string>
+    <string name="action_try_demo">Probeer voorbeeldfoto</string>
+    <string name="action_help">Hoe het werkt</string>
+    <string name="home_pill_png">Transparante PNG</string>
+    <string name="home_pill_svg">Bewerkbare SVG</string>
+    <string name="home_pill_private">100% Privé</string>
+
+    <string name="onboarding_title">Zo werkt CutCraft</string>
+    <string name="onboarding_subtitle">Verwijder achtergronden 100% offline in 3 stappen — zonder cloud.</string>
+    <string name="onboarding_before">Origineel</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Kies of deel een foto</string>
+    <string name="onboarding_step1_desc">Open vanuit de galerij, maak een foto of deel vanuit een andere app.</string>
+    <string name="onboarding_step2_title">2. Verfijn met AI (+ / -)</string>
+    <string name="onboarding_step2_desc">AI selecteert het onderwerp automatisch. Tik + om te behouden of - om te wissen.</string>
+    <string name="onboarding_step3_title">3. Exporteer bewerkbaar</string>
+    <string name="onboarding_step3_desc">Sla op als transparante PNG, WebP of bewerkbare SVG met Auto-Trim.</string>
+    <string name="onboarding_cta_demo">Probeer voorbeeldfoto</string>
+    <string name="onboarding_cta_start">Start met mijn foto</string>
+
+    <string name="action_new_photo">Nieuw</string>
+    <string name="action_undo">Ongedaan</string>
+    <string name="action_compare">Origineel</string>
+    <string name="action_export">Exporteer</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">GRATIS</string>
+
+    <string name="status_encoding">Foto offline analyseren met AI…</string>
+    <string name="status_refining">Selectie bijwerken…</string>
+    <string name="status_exporting">Bewerkbaar bestand genereren…</string>
+    <string name="status_hint_tap">Tik op een object (+) om te behouden of op achtergrond (-) om te wissen</string>
+    <string name="status_export_saved">Opgeslagen in %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Kan deze afbeelding niet laden.</string>
+    <string name="error_ai_failed">AI-fout: %1$s</string>
+    <string name="error_export_failed">Export mislukt: %1$s</string>
+
+    <string name="tab_select">AI &amp; Penseel</string>
+    <string name="tab_edges">Randen</string>
+    <string name="tab_style">Stijl</string>
+
+    <string name="tool_ai_keep">AI Behoud +</string>
+    <string name="tool_ai_remove">AI Wis -</string>
+    <string name="tool_brush_restore">Penseel +</string>
+    <string name="tool_brush_erase">Gum -</string>
+    <string name="action_auto_subject">Auto Object</string>
+    <string name="action_invert">Omkeren</string>
+    <string name="action_clear_edits">Reset</string>
+    <string name="label_brush_size">Penseelgrootte</string>
+
+    <string name="label_edge_shift">Rand verkleinen / uitbreiden</string>
+    <string name="label_edge_feather">Randverzachting</string>
+    <string name="label_auto_trim">Transparante randen automatisch bijsnijden</string>
+    <string name="label_auto_trim_desc">Snijdt strak rond je object voor Canva of Figma</string>
+
+    <string name="label_background">Achtergrond</string>
+    <string name="bg_transparent">Transparant</string>
+    <string name="bg_white">Wit</string>
+    <string name="bg_dark">Donker</string>
+    <string name="bg_blue">Lucht</string>
+    <string name="bg_gradient">Verloop</string>
+    <string name="label_sticker_outline">Stickerrand</string>
+    <string name="outline_none">Geen</string>
+    <string name="outline_thin">Dun</string>
+    <string name="outline_medium">Gemiddeld</string>
+    <string name="outline_thick">Dik</string>
+    <string name="label_drop_shadow">Studioschaduw</string>
+
+    <string name="export_title">Bewerkbare afbeelding exporteren</string>
+    <string name="export_subtitle">Kies formaat voor Photoshop, Figma, Canva, Illustrator of Stickers</string>
+    <string name="fmt_png_std_title">PNG Transparant (Standaard)</string>
+    <string name="fmt_png_std_desc">Scherpe transparantie tot 1080px — Gratis</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Origineel)</string>
+    <string name="fmt_png_hd_desc">Volledige originele resolutie zonder verlies</string>
+    <string name="fmt_webp_title">WebP Transparant Lossless</string>
+    <string name="fmt_webp_desc">Klein bestand voor web, apps en stickers</string>
+    <string name="fmt_svg_mask_title">SVG Bewerkbaar Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Bewerkbare vectorcontour + uitsnede voor Figma &amp; Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Vector Kleurlagen</string>
+    <string name="fmt_svg_layers_desc">100% schaalbare vectorpaden gegroepeerd op kleur</string>
+    <string name="fmt_svg_silhouette_title">SVG Puur Silhouet</string>
+    <string name="fmt_svg_silhouette_desc">Eén strak vectorpad voor Cricut, snijplotters &amp; logo\'s</string>
+    <string name="label_svg_colors">Vector kleurlagen: %1$d</string>
+    <string name="action_save_device">Opslaan</string>
+    <string name="action_save_share">Opslaan &amp; Delen</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ontgrendel Ultra HD, Bewerkbare SVG &amp; Studio-effecten</string>
+    <string name="pro_permanent_active">Levenslang Pro actief — Onbeperkt exporteren zonder advertenties!</string>
+    <string name="pro_pass_active">Gratis 24u Pro-pas actief (nog %1$du)</string>
+    <string name="pro_benefit_no_ads">Geen advertenties — verwijdert banners &amp; interstitials</string>
+    <string name="pro_benefit_hd">Volledige Ultra HD PNG- &amp; lossless WebP-exports</string>
+    <string name="pro_benefit_svg">Bewerkbare SVG: clip-path, kleurlagen &amp; silhouet</string>
+    <string name="pro_benefit_style">Stickerranden, studioschaduwen &amp; verloopachtergronden</string>
+    <string name="pro_benefit_offline">100% on-device AI — eenmalige betaling, geen abonnement</string>
+    <string name="pro_cta_watch_ad">Bekijk 1 korte video • Gratis 24u Pro-pas</string>
+    <string name="pro_cta_loading_ad">Video laden…</string>
+    <string name="pro_cta_buy_forever">Ontgrendel Pro voor altijd — %1$s</string>
+    <string name="pro_restore">Aankoop herstellen</string>
+    <string name="pro_continue_free">Gratis doorgaan</string>
+    <string name="pro_pass_granted">24u Pro-pas geactiveerd! HD, SVG en reclamevrij klaar.</string>
+    <string name="pro_ad_unavailable">Advertentie niet beschikbaar (%1$s). Controleer verbinding of kies Pro.</string>
+    <string name="pro_reason_format">%1$s is een Pro-functie. Ontgrendel 24u gratis of voor altijd!</string>
+    <string name="pro_reason_style">Pro-stijlen (stickerrand, schaduw of achtergrond) zijn actief.</string>
+    <string name="pro_debug_title">Pro-modus (Debug)</string>
+    <string name="pro_debug_desc">Test Pro-functies lokaal in Debug-builds</string>
+</resources>

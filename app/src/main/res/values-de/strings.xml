@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CutCraft</string>
+    <string name="tagline">Offline KI-Hintergrundentferner &amp; Vektorstudio</string>
+
+    <string name="home_badge_offline">100% Offline-KI • Kein Cloud-Upload</string>
+    <string name="home_headline">Jedes Objekt freistellen.\nBearbeitbar exportieren.</string>
+    <string name="home_subheadline">Tippe auf Details zum Behalten oder Löschen mit lokaler MobileSAM-KI. Exportiere als transparentes PNG, WebP oder bearbeitbare SVG-Vektorgrafik.</string>
+    <string name="action_pick_gallery">Aus Galerie wählen</string>
+    <string name="action_take_photo">Foto aufnehmen</string>
+    <string name="action_try_demo">Mit Beispielbild testen</string>
+    <string name="action_help">So funktioniert\'s</string>
+    <string name="home_pill_png">Transparentes PNG</string>
+    <string name="home_pill_svg">Bearbeitbares SVG</string>
+    <string name="home_pill_private">100% Privat</string>
+
+    <string name="onboarding_title">So funktioniert CutCraft</string>
+    <string name="onboarding_subtitle">Hintergründe 100% offline in 3 Schritten entfernen — ganz ohne Cloud.</string>
+    <string name="onboarding_before">Original</string>
+    <string name="onboarding_after">PNG / SVG</string>
+    <string name="onboarding_step1_title">1. Foto wählen oder teilen</string>
+    <string name="onboarding_step1_desc">Aus der Galerie öffnen, fotografieren oder direkt aus einer anderen App teilen.</string>
+    <string name="onboarding_step2_title">2. Mit KI antippen (+ / -)</string>
+    <string name="onboarding_step2_desc">Die KI erkennt das Hauptobjekt automatisch. Tippe + zum Hinzufügen oder - zum Entfernen.</string>
+    <string name="onboarding_step3_title">3. Bearbeitbar exportieren</string>
+    <string name="onboarding_step3_desc">Als transparentes PNG, WebP oder editierbares SVG mit Auto-Trim speichern.</string>
+    <string name="onboarding_cta_demo">Beispielbild testen</string>
+    <string name="onboarding_cta_start">Mit eigenem Foto starten</string>
+
+    <string name="action_new_photo">Neu</string>
+    <string name="action_undo">Rückgängig</string>
+    <string name="action_compare">Original</string>
+    <string name="action_export">Exportieren</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_pro_active">PRO ✓</string>
+    <string name="badge_free">GRATIS</string>
+
+    <string name="status_encoding">Foto wird offline per KI analysiert…</string>
+    <string name="status_refining">Auswahl wird aktualisiert…</string>
+    <string name="status_exporting">Bearbeitbare Datei wird erstellt…</string>
+    <string name="status_hint_tap">Objekt zum Behalten (+) oder Hintergrund zum Entfernen (-) antippen</string>
+    <string name="status_export_saved">Gespeichert unter %1$s (%2$dx%3$d)</string>
+    <string name="error_load_image">Bild konnte nicht geladen werden.</string>
+    <string name="error_ai_failed">KI-Fehler: %1$s</string>
+    <string name="error_export_failed">Export fehlgeschlagen: %1$s</string>
+
+    <string name="tab_select">KI &amp; Pinsel</string>
+    <string name="tab_edges">Kanten</string>
+    <string name="tab_style">Stil</string>
+
+    <string name="tool_ai_keep">KI Behalten +</string>
+    <string name="tool_ai_remove">KI Löschen -</string>
+    <string name="tool_brush_restore">Pinsel +</string>
+    <string name="tool_brush_erase">Radierer -</string>
+    <string name="action_auto_subject">Auto-Objekt</string>
+    <string name="action_invert">Umkehren</string>
+    <string name="action_clear_edits">Zurücksetzen</string>
+    <string name="label_brush_size">Pinselgröße</string>
+
+    <string name="label_edge_shift">Kante verkleinern / erweitern</string>
+    <string name="label_edge_feather">Kantenweichzeichnung</string>
+    <string name="label_auto_trim">Transparente Ränder automatisch zuschneiden</string>
+    <string name="label_auto_trim_desc">Schneidet eng am Objekt zu — ideal für Canva oder Figma</string>
+
+    <string name="label_background">Hintergrund</string>
+    <string name="bg_transparent">Transparent</string>
+    <string name="bg_white">Weiß</string>
+    <string name="bg_dark">Dunkel</string>
+    <string name="bg_blue">Himmel</string>
+    <string name="bg_gradient">Verlauf</string>
+    <string name="label_sticker_outline">Sticker-Rand</string>
+    <string name="outline_none">Kein</string>
+    <string name="outline_thin">Dünn</string>
+    <string name="outline_medium">Mittel</string>
+    <string name="outline_thick">Dick</string>
+    <string name="label_drop_shadow">Studio-Schlagschatten</string>
+
+    <string name="export_title">Bearbeitbares Bild exportieren</string>
+    <string name="export_subtitle">Format für Photoshop, Figma, Canva, Illustrator oder Sticker wählen</string>
+    <string name="fmt_png_std_title">PNG Transparent (Standard)</string>
+    <string name="fmt_png_std_desc">Scharfe Transparenz bis 1080px — Gratis</string>
+    <string name="fmt_png_hd_title">PNG Ultra HD (Original)</string>
+    <string name="fmt_png_hd_desc">Volle Originalauflösung ohne Verlust</string>
+    <string name="fmt_webp_title">WebP Transparent Verlustfrei</string>
+    <string name="fmt_webp_desc">Kleine Dateigröße für Web, Apps und Sticker</string>
+    <string name="fmt_svg_mask_title">SVG Bearbeitbarer Clip-Path</string>
+    <string name="fmt_svg_mask_desc">Editierbarer Vektorpfad + Freisteller für Figma &amp; Illustrator</string>
+    <string name="fmt_svg_layers_title">SVG Vektor-Farbebenen</string>
+    <string name="fmt_svg_layers_desc">100% skalierbare Vektorpfade nach Farben gruppiert</string>
+    <string name="fmt_svg_silhouette_title">SVG Reine Silhouette</string>
+    <string name="fmt_svg_silhouette_desc">Ein sauberer Vektorpfad für Cricut, Plotter &amp; Logos</string>
+    <string name="label_svg_colors">Vektor-Farbebenen: %1$d</string>
+    <string name="action_save_device">Speichern</string>
+    <string name="action_save_share">Speichern &amp; Teilen</string>
+
+    <string name="pro_title">CutCraft Pro</string>
+    <string name="pro_subtitle">Ultra HD, bearbeitbare SVG-Vektoren &amp; Studio-Effekte freischalten</string>
+    <string name="pro_permanent_active">Dauerhaftes Pro aktiv — Werbefrei &amp; unbegrenzte Exporte!</string>
+    <string name="pro_pass_active">Kostenloser 24h Pro-Pass aktiv (noch %1$dh)</string>
+    <string name="pro_benefit_no_ads">Werbefrei — entfernt Banner- &amp; Vollbildanzeigen</string>
+    <string name="pro_benefit_hd">Volle Ultra-HD-PNG- &amp; verlustfreie WebP-Exporte</string>
+    <string name="pro_benefit_svg">Bearbeitbares SVG: Clip-Path, Farbebenen &amp; Silhouette</string>
+    <string name="pro_benefit_style">Sticker-Ränder, Studio-Schatten &amp; Verlaufs-Hintergründe</string>
+    <string name="pro_benefit_offline">100% lokale KI — Einmalkauf ohne Abo</string>
+    <string name="pro_cta_watch_ad">1 kurzes Video ansehen • 24h Pro-Pass gratis</string>
+    <string name="pro_cta_loading_ad">Video wird geladen…</string>
+    <string name="pro_cta_buy_forever">Pro dauerhaft freischalten — %1$s</string>
+    <string name="pro_restore">Kauf wiederherstellen</string>
+    <string name="pro_continue_free">Kostenlos weiter</string>
+    <string name="pro_pass_granted">24h Pro-Pass aktiviert! HD, SVG &amp; werbefrei sind bereit.</string>
+    <string name="pro_ad_unavailable">Anzeige nicht verfügbar (%1$s). Verbindung prüfen oder Pro wählen.</string>
+    <string name="pro_reason_format">%1$s ist eine Pro-Funktion. 24h gratis oder dauerhaft freischalten!</string>
+    <string name="pro_reason_style">Pro-Stile (Sticker-Rand, Schatten oder Hintergrund) sind aktiv.</string>
+    <string name="pro_debug_title">Pro-Testmodus (Debug)</string>
+    <string name="pro_debug_desc">Pro-Funktionen lokal in Debug-Builds testen</string>
+</resources>
